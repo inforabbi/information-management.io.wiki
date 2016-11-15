@@ -1,6 +1,6 @@
 # 第一部分：information behavior for Community of Practice（实践社群的信息行为，其实就是关于群体的信息行为研究）
 * Collect articles on these topics in international scientific journals.   
-* @@color(red):Make a data model and database for e-gov and e-business research for these topics and their article titles, and insert abstracts in the database.@@   
+*** Make a data model and database for e-gov and e-business research for these topics and their article titles, and insert abstracts in the database.**
 * What can be found on the Internet about these topics  
 * Which universities seem to deliver major research in these areas?  
 * Which consultancy firms have profiled themselves on these topics (and how)?   *Which organizations seem to have the chosen topic as a key challenge?   
